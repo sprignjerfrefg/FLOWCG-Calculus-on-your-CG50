@@ -20,6 +20,12 @@ FlowCG is an independent, AI-assisted calculator software project aiming to brin
 
 **Status:** Experimental binary distribution for the fx-CG50. The original installer is available below; editable source has not yet been recovered.
 
+## Interface preview
+
+![FlowCG calculus menu and factoring limit template](assets/flowcg-1.1-preview.png)
+
+*Authentic preview from FlowCG 1.1 (earlier development version). The current downloadable build may differ.*
+
 ## Project scope
 
 - Template-based calculus and algebra input
@@ -63,7 +69,8 @@ The target is the fx-CG50 using native C/C++ with fxSDK and gint. Build commands
 - [x] Publish original installer and verify its integrity
 - [ ] Recover original source and dependencies
 - [ ] Document reproducible builds and licensing
-- [ ] Publish authentic interface screenshots
+- [x] Publish an authentic earlier interface preview
+- [ ] Capture current build on a physical fx-CG50
 - [ ] Verify mathematical results and physical calculator operation
 - [ ] Expand regression tests and contributor documentation
 
@@ -78,6 +85,10 @@ The report outlines the project motivation, technical approach, development iter
 Inspired by FlowCE for the TI-84 Plus CE; credit goes to its original developer. FlowCG development has been AI-assisted. No affiliation with Casio or FlowCE is implied.
 
 Source licensing is pending review of the original project and its dependencies. Public visibility does not itself grant an open-source license.
+
+## Help improve FlowCG
+
+Own a Casio fx-CG50? Try the experimental installer and share your results. A useful hardware report includes your firmware version, the operation tested, inputs, expected answer and actual result. [Submit feedback](https://github.com/sprignjerfrefg/FLOWCG/issues/new). If you find FlowCG useful, consider starring the repository or sharing it with other calculator enthusiasts.
 
 ## Testing status
 
